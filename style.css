@@ -1,0 +1,53 @@
+:root{--bg:#f2f6fa;--card:#fff;--tx:#14233a;--mut:#5a6b80;--pri:#0058a8;--grn:#00a050;--yel:#f8c800;--bd:#d3dde8;--ok:#00a050;--bad:#c0392b}
+@media(prefers-color-scheme:dark){:root{--bg:#12171c;--card:#1b232b;--tx:#e8edf2;--mut:#9aa8b6;--pri:#4da3e8;--grn:#2fc47a;--bd:#2f3b47}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx)}
+header{background:#fff;color:#0058a8;padding:8px 16px 11px;position:sticky;top:0;z-index:1000;text-align:center;border-bottom:5px solid;border-image:linear-gradient(90deg,#0058a8 0 55%,#00a050 55% 80%,#f8c800 80% 100%) 1}
+header img{display:block;margin:0 auto;max-width:100%;height:auto;max-height:64px}
+header h1{margin:4px 0 0;font-size:15px}
+header small{color:#00a050;font-weight:600}
+main{max-width:900px;margin:0 auto;padding:12px}
+section{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--grn);border-radius:10px;padding:14px;margin-bottom:12px}
+h2{font-size:15px;margin:0 0 10px;color:var(--pri);border-bottom:2px solid var(--yel);padding-bottom:4px;text-transform:uppercase;letter-spacing:.04em}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+label{font-size:12px;color:var(--mut);display:block;margin-bottom:3px}
+input,select,textarea{width:100%;padding:9px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--tx);font:inherit}
+textarea{min-height:80px}
+button{padding:10px 14px;border:0;border-radius:6px;background:var(--pri);color:#fff;font-weight:600;font:inherit;cursor:pointer}
+button.sec{background:transparent;color:var(--pri);border:1px solid var(--pri)}
+#pdf,#cam{background:var(--grn)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--yel);border-color:var(--pri)}
+button.del{background:var(--bad);padding:4px 8px;font-size:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#map{height:320px;border-radius:8px;border:1px solid var(--bd)}
+.ck{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--bd);font-size:14px}
+.ck select{width:130px}
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:10px}
+.foto{border:1px solid var(--bd);border-radius:8px;padding:6px;font-size:12px}
+.foto img{width:100%;border-radius:4px;display:block}
+.foto input{margin-top:4px;padding:5px;font-size:12px}
+.hid{display:none}
+#st{font-size:13px;color:var(--mut);margin-top:6px}
+@media print{header{position:static;border:0}button,.noprint,#map{display:none!important}body{background:#fff;color:#000}section{break-inside:avoid;border-color:#999}input,select,textarea{border:0;background:none;color:#000;padding:2px}}
+
+/* Tela de acesso */
+#loginGate{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(135deg,rgba(0,88,168,.96),rgba(0,60,110,.96))}
+#loginCard{width:min(100%,420px);background:#fff;color:#14233a;border-radius:16px;padding:30px;box-shadow:0 18px 55px rgba(0,0,0,.25)}
+#loginCard .login-mark{width:54px;height:54px;margin:0 auto 14px;border-radius:14px;background:#eaf3fb;color:#0058a8;display:grid;place-items:center;font-size:26px}
+#loginCard h1{margin:0;text-align:center;color:#0058a8;font-size:21px}
+#loginCard p{margin:8px 0 22px;text-align:center;color:#5a6b80;font-size:13px}
+#loginCard label{font-size:13px;color:#34445a;margin:12px 0 5px}
+#loginCard input{background:#f2f6fa;color:#14233a}
+#loginCard button{width:100%;margin-top:18px;background:#0058a8}
+#loginError{display:none;margin-top:12px;color:#c0392b;font-size:13px;text-align:center}
+#loginNote{font-size:11px!important;margin:14px 0 0!important;color:#6b7785!important}
+#registerCard{width:min(100%,460px);max-height:90vh;overflow:auto;background:#fff;color:#14233a;border-radius:16px;padding:26px;box-shadow:0 18px 55px rgba(0,0,0,.25)}
+#registerCard h2{margin:0;text-align:center;color:#0058a8;font-size:21px}
+#registerCard p{margin:8px 0 16px;text-align:center;color:#5a6b80;font-size:13px}
+#registerCard label{display:block;font-size:13px;color:#34445a;margin:10px 0 5px}
+#registerCard input{background:#f2f6fa;color:#14233a}
+#registerCard button{width:100%;margin-top:14px;background:#0058a8}
+.login-link{display:block;width:100%;margin-top:12px;background:transparent!important;color:#0058a8!important;border:1px solid #cbd8e6!important}
+#registerError,#registerSuccess{display:none;margin-top:10px;font-size:13px;text-align:center}
+#registerError{color:#c0392b}
+#registerSuccess{color:#16803c}
