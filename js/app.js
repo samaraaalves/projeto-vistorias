@@ -1,7 +1,7 @@
 const SUPABASE_URL = 'https://rmmbhcflbrrnczkumnub.supabase.co';
 
 // Substitua pelo valor da sua chave pública sb_publishable_
-const SUPABASE_PUBLISHABLE_KEY = 'COLE_AQUI_SUA_CHAVE_PUBLICA';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_AGMp1OuJoZDCVWSjUREJTQ_zgSktFCC';
 
 const supabaseClient = window.supabase.createClient(
   SUPABASE_URL,
