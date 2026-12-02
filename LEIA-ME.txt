@@ -1,0 +1,10 @@
+PROJETO VISTORIAS
+
+Estrutura:
+- index.html: estrutura da página
+- css/style.css: estilos visuais
+- js/app.js: funcionalidades, login/cadastro demonstrativos, mapa e PDF
+
+Para abrir: abra a pasta projeto_vistorias no Visual Studio Code e execute index.html com Live Server ou abra no navegador.
+
+ATENÇÃO: login/cadastro atual é demonstrativo e grava dados localmente no navegador. Não use com dados reais nem senhas reais. Para produção, conecte a autenticação a um backend/banco seguro.
