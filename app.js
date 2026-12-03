@@ -154,11 +154,9 @@ function setPoint(lat,lng,acc){
 map.on('click',e=>{setPoint(e.latlng.lat,e.latlng.lng);$('acc').value='manual'});
 ['lat','lng'].forEach(i=>$(i).addEventListener('change',()=>{const a=$('lat').value.replace(',','.'),b=$('lng').value.replace(',','.');if(a===''||b==='')return;$('lat').value=a;$('lng').value=b;setPoint(a,b);$('acc').value='manual';map.setView([+a,+b],18)}));
 function getPos(){return new Promise((res,rej)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(p=>res(p.coords),rej,{enableHighAccuracy:true,timeout:15000,maximumAge:0}):rej(new Error('GPS indisponível')))}
-$('gps').onclick=async()=>$('st').textContent='Obtendo localização…';
+$('gps').onclick=async()=>{$('st').textContent='Obtendo localização…';
   try{const c=await getPos();setPoint(c.latitude,c.longitude,c.accuracy);map.setView([c.latitude,c.longitude],19);$('st').textContent='Localização obtida (±'+Math.round(c.accuracy)+' m).'}
-catch(e){
-  $('st').textContent='Erro GPS ('+e.code+'): '+e.message;
-}
+  catch(e){$('st').textContent='Não foi possível obter o GPS. Permita a localização no navegador (requer HTTPS).'}};
 // fotos
 const LOGO=document.getElementById('logo');
 const fmt=d=>new Date(d).toLocaleString('pt-BR');
